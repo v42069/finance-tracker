@@ -1,0 +1,14 @@
+# Personal financial data (NEVER commit to git)
+data/financials.json
+data/financials.json.tmp
+data/personal*
+data/backups/
+data/*.rtf
+data/*.csv
+data/*.txt
+*.local.json
+
+# OS / editor files
+.DS_Store
+node_modules/
+npm-debug.log*

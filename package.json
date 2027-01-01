@@ -1,0 +1,13 @@
+{
+  "name": "ledger-inr",
+  "version": "1.0.0",
+  "description": "Local-first personal finance tracker for INR income, expenses, and monthly budgets.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
